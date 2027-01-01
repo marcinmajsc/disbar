@@ -39,6 +39,36 @@
             "value" : "「%@」ほか%lld個のアプリが信頼済みでないため、ライブアクティビティを表示しています。"
           }
         },
+        "pl" : {
+          "variations" : {
+            "plural" : {
+              "few" : {
+                "stringUnit" : {
+                  "state" : "needs_review",
+                  "value" : "Aplikacja %1$@ i %2$lld inne aplikacje nie są zaufane, więc aktywność na żywo jest widoczna."
+                }
+              },
+              "many" : {
+                "stringUnit" : {
+                  "state" : "needs_review",
+                  "value" : "Aplikacja %1$@ i %2$lld innych aplikacji nie są zaufane, więc aktywność na żywo jest widoczna."
+                }
+              },
+              "one" : {
+                "stringUnit" : {
+                  "state" : "needs_review",
+                  "value" : "Aplikacja %1$@ i %2$lld inna aplikacja nie są zaufane, więc aktywność na żywo jest widoczna."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "needs_review",
+                  "value" : "Aplikacja %1$@ i %2$lld innej aplikacji nie są zaufane, więc aktywność na żywo jest widoczna."
+                }
+              }
+            }
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -132,6 +162,36 @@
             "value" : "「%@」ほか%lld個のアプリが信頼済みでないため、メニューバーアイコンを表示しています。"
           }
         },
+        "pl" : {
+          "variations" : {
+            "plural" : {
+              "few" : {
+                "stringUnit" : {
+                  "state" : "needs_review",
+                  "value" : "Aplikacja %1$@ i %2$lld inne aplikacje nie są zaufane, więc ikona na pasku menu jest widoczna."
+                }
+              },
+              "many" : {
+                "stringUnit" : {
+                  "state" : "needs_review",
+                  "value" : "Aplikacja %1$@ i %2$lld innych aplikacji nie są zaufane, więc ikona na pasku menu jest widoczna."
+                }
+              },
+              "one" : {
+                "stringUnit" : {
+                  "state" : "needs_review",
+                  "value" : "Aplikacja %1$@ i %2$lld inna aplikacja nie są zaufane, więc ikona na pasku menu jest widoczna."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "needs_review",
+                  "value" : "Aplikacja %1$@ i %2$lld innej aplikacji nie są zaufane, więc ikona na pasku menu jest widoczna."
+                }
+              }
+            }
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -208,6 +268,12 @@
             "value" : "「%@」が信頼済みでないため、ライブアクティビティを表示しています。"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Aplikacja %@ nie jest zaufana, więc aktywność na żywo jest widoczna."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -247,6 +313,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "「%@」が信頼済みでないため、メニューバーアイコンを表示しています。"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Aplikacja %@ nie jest zaufana, więc ikona na pasku menu jest widoczna."
           }
         },
         "ru" : {
@@ -290,6 +362,12 @@
             "value" : "追加"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Dodaj"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -331,6 +409,12 @@
             "value" : "アプリを追加"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Dodaj aplikację"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -369,6 +453,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "すべてのアプリ"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Wszystkie aplikacje"
           }
         },
         "ru" : {
@@ -412,6 +502,12 @@
             "value" : "許可"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Pozwól"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -450,6 +546,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "アクセスを許可"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Zezwól na dostęp"
           }
         },
         "ru" : {
@@ -492,6 +594,12 @@
             "value" : "表示方法を変更するには、両方の設定ファイルへのアクセスを許可してください。"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Zezwól na dostęp do obu plików ustawień, aby zmienić sposób wyświetlania."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -530,6 +638,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "この設定を変更するには、Disbarが使う設定ファイルへのアクセスを許可してください。"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Zezwól aplikacji Disbar na dostęp do plików ustawień, aby to zmienić."
           }
         },
         "ru" : {
@@ -572,6 +686,12 @@
             "value" : "ライブアクティビティの設定へのアクセスを許可"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Zezwól na dostęp do ustawień aktywności na żywo"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -610,6 +730,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "メニューバーの設定へのアクセスを許可"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Zezwól na dostęp do ustawień paska menu"
           }
         },
         "ru" : {
@@ -652,6 +778,12 @@
             "value" : "変更を保存するには、ライブアクティビティの設定へのアクセスを許可してください。"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Zezwól na dostęp do ustawień aktywności na żywo, aby aplikacja Disbar mogła zapisać tę zmianę."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -690,6 +822,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "アイコンの表示を変更するには、メニューバーの設定へのアクセスを許可してください。"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Zezwól na dostęp do ustawień paska menu, aby aplikacja Disbar mogła zmienić ikonę."
           }
         },
         "ru" : {
@@ -732,6 +870,12 @@
             "value" : "設定を更新するには、メニューバーの設定へのアクセスを許可してください。"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Zezwól na dostęp do ustawień paska menu, aby aplikacja Disbar mogła je uaktualnić."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -770,6 +914,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "アクセスを許可…"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Zezwól na dostęp…"
           }
         },
         "ru" : {
@@ -812,6 +962,12 @@
             "value" : "Macの再起動後もDisbarが動作するように、「ログイン項目」でDisbarを許可してください。"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Zezwól na działanie aplikacji Disbar w rzeczach otwieranych podczas logowania, aby działała po ponownym uruchomieniu."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -852,6 +1008,12 @@
             "value" : "「ログイン項目」でDisbarを許可してください。"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Zezwól na działanie aplikacji Disbar w rzeczach otwieranych podczas logowania."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -890,6 +1052,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "保護の上書きを許可…"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Zezwól na obejście ochrony…"
           }
         },
         "ru" : {
@@ -933,6 +1101,12 @@
             "value" : "許可…"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Pozwól…"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -972,6 +1146,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "許可済み"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Dozwolone"
           }
         },
         "ru" : {
@@ -1014,6 +1194,12 @@
             "value" : "変更を適用中…"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Stosuję zmianę…"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1052,6 +1238,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "保護の上書きを使ったアプリは、Disbarのリストに追加されます。信頼するアプリは、リストでスイッチをオンにしてください。"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Aplikacje pojawiają się w oknie Disbar, gdy użyją obejścia ochrony. Włącz je tam, aby oznaczyć je jako zaufane."
           }
         },
         "ru" : {
@@ -1094,6 +1286,12 @@
             "value" : "信頼済みのアプリは表示対象から除外されます。"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Zaufane aplikacje nie wyświetlają wskaźnika."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1132,6 +1330,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "戻る"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Wstecz"
           }
         },
         "ru" : {
@@ -1174,6 +1378,12 @@
             "value" : "ファイルを選択できない場合は、フルディスクアクセスを使う"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Nie możesz wybrać pliku? Użyj pełnego dostępu do dysku"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1212,6 +1422,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "キャンセル"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Anuluj"
           }
         },
         "ru" : {
@@ -1254,6 +1470,12 @@
             "value" : "Disbarが設定ファイルにアクセスできるか確認してください。Disbarを開き直し、もう一度アンインストールしてください。保存済みの設定は残っています。"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Sprawdź dostęp aplikacji Disbar do jej plików ustawień, a następnie otwórz ją ponownie i spróbuj jeszcze raz ją odinstalować. Zapisane ustawienia zostały zachowane."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1292,6 +1514,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "アップデートを確認…"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Sprawdź uaktualnienia…"
           }
         },
         "ru" : {
@@ -1334,6 +1562,12 @@
             "value" : "信頼するアプリを選択してください。信頼済みのアプリではインジケータは表示されません。"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Wybierz aplikację, którą chcesz oznaczyć jako zaufaną. Zaufane aplikacje nigdy nie wyświetlają wskaźnika."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1374,6 +1608,12 @@
             "value" : "表示方法を選択"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Wybierz sposób wyświetlania"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1412,6 +1652,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "表示方法を選択"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Wybierz sposób wyświetlania"
           }
         },
         "ru" : {
@@ -1455,6 +1701,12 @@
             "value" : "リストの下の「**+**」をクリックし、「**Disbar**」を選んで「**追加**」をクリックします。"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kliknij **+** pod listą, wybierz **Disbar**, a następnie kliknij **Dodaj**."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1494,6 +1746,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "「**+**」をクリックし、「**Disbar**」を選んで「**追加**」をクリックします。"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kliknij **+**, wybierz **Disbar**, a następnie kliknij **Dodaj**."
           }
         },
         "ru" : {
@@ -1537,6 +1795,12 @@
             "value" : "「**システム保護を無視**」を選び、各項目の横の「**OK**」をクリックします。最後に「**フルディスクアクセスをオンにする**」をクリックします。"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kliknij **Ominięcie ochrony systemowej**, następnie **OK** obok każdej pozycji i **Włącz pełny dostęp do dysku**."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1576,6 +1840,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "「**システム保護を上書き**」を選び、各項目の横の「**OK**」をクリックします。最後に「**システムとアプリの保護の上書きを許可**」をクリックします。"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kliknij **Obejście ochrony systemowej**, następnie **OK** obok każdej pozycji i **Pozwól na obchodzenie ochrony systemowej i aplikacji**."
           }
         },
         "ru" : {
@@ -1619,6 +1889,12 @@
             "value" : "下の「**フルディスクアクセス設定を開く…**」をクリックし、「**フルディスクアクセス**」を選びます。"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kliknij poniżej **Otwórz ustawienia pełnego dostępu do dysku…**, a następnie **Pełny dostęp do dysku**."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1658,6 +1934,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "「**設定を開く…**」をクリックします。"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kliknij **Otwórz ustawienia…**"
           }
         },
         "ru" : {
@@ -1700,6 +1982,12 @@
             "value" : "「許可」をクリックして、この「Preferences」フォルダを選択してください。Disbarが変更するのは、コントロールセンターが管理するメニューバーアイコンの一覧だけです。"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kliknij Pozwól, aby wybrać ten folder „Preferences”. Disbar zmienia tylko listę paska menu centrum sterowania."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1738,6 +2026,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "このウインドウを閉じても、Disbarはバックグラウンドで動作します。"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Zamknięcie tego okna pozostawia aplikację Disbar uruchomioną w tle."
           }
         },
         "ru" : {
@@ -1780,6 +2074,12 @@
             "value" : "このウインドウを閉じるとDisbarは終了します。"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Zamknięcie tego okna kończy pracę aplikacji Disbar."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1818,6 +2118,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "macOSは、ライブアクティビティを非表示にするアプリを「com.apple.universalaccess.plist」に記録します。Disbarはこのリストにアプリを追加します。"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "com.apple.universalaccess.plist, lista aplikacji systemu macOS z ukrytą aktywnością na żywo. Disbar dodaje do niej aplikacje."
           }
         },
         "ru" : {
@@ -1860,6 +2166,12 @@
             "value" : "続ける"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Dalej"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1898,6 +2210,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "コントロールセンターの「Preferences」フォルダには、メニューバーアイコンの一覧があります。Disbarはこの一覧で対象のアイコンを非表示にします。"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Folder „Preferences” centrum sterowania zawiera listę ikon paska menu. Disbar oznacza w nim ikonę jako ukrytą."
           }
         },
         "ru" : {
@@ -1941,6 +2259,12 @@
             "value" : "trackedApplicationsを解析できませんでした。"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Nie udało się przetworzyć trackedApplications."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1980,6 +2304,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "AXVisualSupportAgentの設定を読み込めませんでした。"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Nie udało się odczytać preferencji AXVisualSupportAgent."
           }
         },
         "ru" : {
@@ -2022,6 +2352,12 @@
             "value" : "コントロールセンターの設定を読み込めませんでした。Disbarが設定ファイルにアクセスできるか確認してください。"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Nie udało się odczytać preferencji centrum sterowania. Sprawdź dostęp aplikacji Disbar do jej plików ustawień."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2062,6 +2398,12 @@
             "value" : "すべての設定を元に戻すことはできませんでした"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Nie udało się przywrócić wszystkich ustawień"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2100,6 +2442,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "メニューバーの設定を元に戻せませんでした。Disbarが設定ファイルにアクセスできるか確認してください。"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Nie udało się przywrócić ustawień paska menu. Sprawdź dostęp aplikacji Disbar do jej plików ustawień."
           }
         },
         "ru" : {
@@ -2143,6 +2491,12 @@
             "value" : "trackedApplicationsを更新できませんでした。"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Nie udało się uaktualnić trackedApplications."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2184,6 +2538,12 @@
             "value" : "AXVisualSupportAgentの設定を書き込めませんでした。"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Nie udało się zapisać preferencji AXVisualSupportAgent."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2222,6 +2582,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Disbarを移動できませんでした"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Nie udało się przenieść aplikacji Disbar"
           }
         },
         "ru" : {
@@ -2268,6 +2634,12 @@
             "value" : "メニューバーアイコンが非表示になったかどうかを確認できません。"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Disbar nie może potwierdzić, czy ikona na pasku menu jest ukryta."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -2306,6 +2678,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "この環境ではメニューバーアイコンを非表示にできません。現在、アップデートを準備中です。"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Disbar nie może tutaj ukryć ikony na pasku menu. Aktualizacja jest w przygotowaniu."
           }
         },
         "ru" : {
@@ -2354,6 +2732,12 @@
             "value" : "DisbarはまだmacOS %lld.%lldでメニューバーアイコンを非表示にできません。"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Disbar nie może jeszcze ukryć ikony na pasku menu w systemie macOS %lld.%lld."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2393,6 +2777,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Disbarが変更するのは、ここで説明した設定だけです。データをMacの外に送信することはありません。アクセス許可は「システム設定」＞「プライバシーとセキュリティ」で取り消せます。"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Disbar nie zmienia niczego innego w tych plikach ani nigdzie indziej, a żadne dane nie opuszczają Twojego Maca. Dostęp można odebrać w Ustawieniach systemowych › Prywatność i ochrona."
           }
         },
         "ru" : {
@@ -2435,6 +2825,12 @@
             "value" : "Disbarはオフです"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Disbar wyłączony"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2473,6 +2869,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "このバージョンのmacOSには対応していません。macOSまたはDisbarをアップデートすると解決する場合があります。"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Disbar nie obsługuje tej wersji systemu macOS. Uaktualnienie systemu macOS lub aplikacji Disbar może rozwiązać ten problem."
           }
         },
         "ru" : {
@@ -2515,6 +2917,12 @@
             "value" : "Disbarはオンです"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Disbar włączony"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2553,6 +2961,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Disbarヘルプ"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Pomoc aplikacji Disbar"
           }
         },
         "ru" : {
@@ -2595,6 +3009,12 @@
             "value" : "DisbarはmacOSの2つの設定ファイルを変更し、ライブアクティビティとメニューバーアイコンを隠します。各項目の「許可…」をクリックし、開いたウインドウで「許可」をクリックしてください。対象は自動で選択されます。"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Disbar ukrywa aktywność na żywo i ikonę na pasku menu, zmieniając dwa pliki ustawień systemu macOS. Kliknij Pozwól… obok każdego z nich, a następnie kliknij Pozwól w otwartym oknie. Disbar wybierze odpowiedni plik."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2633,6 +3053,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Disbarはメニューバーアイコンを自動で隠しますが、保護の上書きが許可されていないと、実際に隠れたかどうかを確認できません。"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Aplikacja Disbar automatycznie ukrywa ikonę paska menu, ale bez obejścia ochrony nie może potwierdzić, że zniknęła."
           }
         },
         "ru" : {
@@ -2675,6 +3101,12 @@
             "value" : "ライブアクティビティの表示はmacOSの設定に従います。"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Disbar pozostawia aktywność na żywo w formie wyświetlanej przez system macOS."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2713,6 +3145,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Disbarが設定ファイルにアクセスできなくなったため、アイコンが再び表示されることがあります。"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Aplikacja Disbar utraciła dostęp do swoich plików ustawień, więc ikona może pojawić się ponownie."
           }
         },
         "ru" : {
@@ -2755,6 +3193,12 @@
             "value" : "Disbarにアクセスを許可してください"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Aplikacja Disbar wymaga dostępu"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2793,6 +3237,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Disbarの状態を確認してください"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Aplikacja Disbar wymaga uwagi"
           }
         },
         "ru" : {
@@ -2835,6 +3285,12 @@
             "value" : "メニューバーアイコンを隠そうとしましたが、macOSからの情報では結果を確認できませんでした。保護の上書きを許可すると、Disbarがメニューバーを直接確認できます。"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Aplikacja Disbar próbowała usunąć ikonę z paska menu, ale system macOS nie potwierdził jej usunięcia. Zezwól na obejście ochrony, aby aplikacja Disbar mogła bezpośrednio sprawdzić pasek menu."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2875,6 +3331,12 @@
             "value" : "保護の上書きを示すメニューバーアイコンとライブアクティビティの表示を元に戻します。続いて、Disbarをログイン項目から削除し、ゴミ箱に移動します。\n\nその後、「システム設定」＞「プライバシーとセキュリティ」で、Disbarに許可したファイルへのアクセスと「システムとアプリの保護の上書き」を取り消すこともできます。"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Aplikacja Disbar przywróci ikonę obejścia ochrony na pasku menu i aktywności na żywo do stanu ustawionego przez system macOS, usunie się z rzeczy otwieranych podczas logowania i przeniesie się do Kosza.\n\nNastępnie możesz także odebrać aplikacji Disbar dostęp do plików i uprawnienie do obejścia ochrony systemowej i aplikacji w Ustawieniach systemowych › Prywatność i ochrona."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2913,6 +3375,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "完了"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Gotowe"
           }
         },
         "ru" : {
@@ -2956,6 +3424,12 @@
             "value" : "アンインストールを完了するには、FinderでDisbarをゴミ箱にドラッグしてください。\n\n%@"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Aby zakończyć odinstalowywanie, przeciągnij aplikację Disbar do Kosza w Finderze.\n\n%@"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2994,6 +3468,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "パスワードを入力し、「**設定を改変**」をクリックします。"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Wprowadź hasło i kliknij w **Modyfikuj ustawienia**."
           }
         },
         "ru" : {
@@ -3036,6 +3516,12 @@
             "value" : "パスワードを求められたら入力します。"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Jeśli pojawi się prośba, wprowadź hasło."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3074,6 +3560,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "一般"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ogólne"
           }
         },
         "ru" : {
@@ -3116,6 +3608,12 @@
             "value" : "バックグラウンドでメニューバーアイコンを非表示にしています…"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ukrywam ikonę paska menu w tle…"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3154,6 +3652,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "メニューバーアイコンを隠しています… macOSはまだアイコンを表示しています。"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ukrywam ikonę paska menu… System macOS obecnie ją wyświetla."
           }
         },
         "ru" : {
@@ -3197,6 +3701,12 @@
             "value" : "一部のみ許可"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Nieukończone"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3237,6 +3747,12 @@
             "value" : "Macの保護機能はそのまま"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Chroń swojego Maca"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3275,6 +3791,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Macを再起動しても、選んだ表示方法が適用されます。"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Zachowuje wybór po ponownym uruchomieniu."
           }
         },
         "ru" : {
@@ -3318,6 +3840,12 @@
             "value" : "最終使用：%@"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ostatnio używane: %@"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3356,6 +3884,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "ライブアクティビティとメニューバーアイコンは非表示です。"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Aktywności na żywo i ikona paska menu są ukryte."
           }
         },
         "ru" : {
@@ -3398,6 +3932,12 @@
             "value" : "ライブアクティビティの代わりにメニューバーアイコンを表示します。"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Aktywności na żywo są ukryte. Zamiast nich aplikacje wyświetlają ikonę paska menu."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3436,6 +3976,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "すべてのアプリでライブアクティビティを隠し、代わりにメニューバーアイコンを表示します。"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Aktywności na żywo pozostają ukryte, a ikona paska menu pojawia się dla każdej aplikacji."
           }
         },
         "ru" : {
@@ -3479,6 +4025,12 @@
             "value" : "ライブアクティビティ"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Aktywność na żywo"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3517,6 +4069,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "ライブアクティビティの設定"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ustawienia aktywności na żywo"
           }
         },
         "ru" : {
@@ -3565,6 +4123,12 @@
             "value" : "DisbarはまだmacOS %lld.%lldに対応していません"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "System macOS %lld.%lld nie jest jeszcze obsługiwany"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3604,6 +4168,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "アクセス許可を維持してログイン時に自動で開くには、「アプリケーション」フォルダからDisbarを起動する必要があります。Disbarをこのフォルダに移動し、開き直します。"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "System macOS pozwala aplikacji Disbar zachować uprawnienia i uruchamiać się przy logowaniu tylko wtedy, gdy znajduje się ona w folderze Aplikacje. Disbar przeniesie się tam i otworzy ponownie."
           }
         },
         "ru" : {
@@ -3646,6 +4216,12 @@
             "value" : "アプリが「システムとアプリの保護の上書き」を使うと、ライブアクティビティやメニューバーアイコンが表示されます。Disbarで両方を隠せます。"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "System macOS wyświetla aktywność na żywo i ikonę na pasku menu, gdy aplikacja używa obejścia ochrony systemowej i aplikacji. Aplikacja Disbar ukrywa je, aby nie przeszkadzały."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3684,6 +4260,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "すべてのアプリでライブアクティビティが表示されます。"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "System macOS wyświetla aktywność na żywo dla każdej aplikacji."
           }
         },
         "ru" : {
@@ -3727,6 +4309,12 @@
             "value" : "メニューバーアイコン"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ikona paska menu"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3765,6 +4353,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "メニューバーの設定"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ustawienia paska menu"
           }
         },
         "ru" : {
@@ -3807,6 +4401,12 @@
             "value" : "Disbarを「アプリケーション」フォルダに移動しますか？"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Przenieść aplikację Disbar do folderu Aplikacje?"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3845,6 +4445,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "「アプリケーション」に移動"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Przenieś do Aplikacji"
           }
         },
         "ru" : {
@@ -3888,6 +4494,12 @@
             "value" : "表示しない"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Brak"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3926,6 +4538,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "このバージョンのmacOSでは使えません。"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Nie jest obsługiwane w tej wersji systemu macOS."
           }
         },
         "ru" : {
@@ -3968,6 +4586,12 @@
             "value" : "どのアプリが保護を上書きしても、何も表示しません（推奨）。"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Gdy aplikacja używa obejścia ochrony, nic się nie pojawia. Zalecane."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4008,6 +4632,12 @@
             "value" : "Macの保護機能は無効になりません。Disbarをオフにすると元の表示に戻ります。"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Nic nie jest wyłączone. Wyłącz aplikację Disbar, aby wszystko przywrócić."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4046,6 +4676,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "アプリがMacを制御するときの表示を「表示しない」「メニューバーアイコン」「ライブアクティビティ」から選べます。"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Nic, ikona paska menu lub aktywność na żywo, gdy aplikacja przejmuje kontrolę."
           }
         },
         "ru" : {
@@ -4089,6 +4725,12 @@
             "value" : "オフ"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Wyłączone"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4127,6 +4769,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "オフの場合、新たに検出されたアプリではライブアクティビティが表示されます。"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Wyłączone: aplikacje, których Disbar jeszcze nie wykrył, wyświetlają aktywność na żywo."
           }
         },
         "ru" : {
@@ -4169,6 +4817,12 @@
             "value" : "オフの場合、新たに検出されたアプリではメニューバーアイコンが表示されます。"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Wyłączone: aplikacje, których Disbar jeszcze nie wykrył, wyświetlają ikonę paska menu."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4207,6 +4861,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "信頼していないアプリでのみ、アイコンやライブアクティビティを表示します。設定は再起動後も維持されます。"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Tylko aplikacje, którym nie ufasz, wyświetlają wskaźnik. Wybór zostaje zachowany po ponownym uruchomieniu."
           }
         },
         "ru" : {
@@ -4249,6 +4909,12 @@
             "value" : "ログイン時に開く"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Otwieraj podczas logowania"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4287,6 +4953,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "ログイン時にDisbarを開くには許可が必要です"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Otwieranie podczas logowania wymaga zgody"
           }
         },
         "ru" : {
@@ -4329,6 +5001,12 @@
             "value" : "フルディスクアクセス設定を開く…"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Otwórz ustawienia pełnego dostępu do dysku…"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4367,6 +5045,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "ログイン項目を開く…"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Otwórz rzeczy otwierane podczas logowania…"
           }
         },
         "ru" : {
@@ -4409,6 +5093,12 @@
             "value" : "設定を開く…"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Otwórz ustawienia…"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4447,6 +5137,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "アクセス権…"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Uprawnienia…"
           }
         },
         "ru" : {
@@ -4490,6 +5186,12 @@
             "value" : "FinderでDisbarを「アプリケーション」フォルダにドラッグし、そこから開いてください。\n\n%@"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Przeciągnij aplikację Disbar do folderu Aplikacje w Finderze, a następnie otwórz ją z tego folderu.\n\n%@"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4531,6 +5233,12 @@
             "value" : "保護の上書き"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Obejście ochrony"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4569,6 +5277,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "保護の上書き時の表示方法"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Wskaźnik obejścia ochrony"
           }
         },
         "ru" : {
@@ -4612,6 +5326,12 @@
             "value" : "保護の上書きを示すメニューバーアイコン"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ikona obejścia ochrony na pasku menu"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4650,6 +5370,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "終了"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Zakończ"
           }
         },
         "ru" : {
@@ -4692,6 +5418,12 @@
             "value" : "アイコンが消えたかどうかをDisbarが確認できます（推奨）。"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Zalecane. Pozwala aplikacji Disbar potwierdzić, że ikona na pasku menu zniknęła."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4730,6 +5462,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "リリースノート"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Informacje o wydaniu"
           }
         },
         "ru" : {
@@ -4773,6 +5511,12 @@
             "value" : "アプリをリストから削除"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Usuń aplikację z listy"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4811,6 +5555,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "リストから削除"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Usuń z listy"
           }
         },
         "ru" : {
@@ -4853,6 +5603,12 @@
             "value" : "問題を報告…"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Zgłoś problem…"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4891,6 +5647,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "「com.apple.universalaccess.plist」を選択し、「許可」をクリックしてください。"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Wybierz plik com.apple.universalaccess.plist, a następnie kliknij Pozwól."
           }
         },
         "ru" : {
@@ -4933,6 +5695,12 @@
             "value" : "設定ファイルへのアクセス"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Dostęp do plików ustawień"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4973,6 +5741,12 @@
             "value" : "設定は元に戻りましたが、Disbarをゴミ箱に移動できませんでした"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ustawienia zostały przywrócone, ale nie udało się przenieść aplikacji Disbar do Kosza"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5011,6 +5785,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "設定…"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ustawienia…"
           }
         },
         "ru" : {
@@ -5054,6 +5834,12 @@
             "value" : "表示対象"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Pokazuj wskaźnik dla"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5093,6 +5879,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "ステップ %lld / 3"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Krok %lld z 3"
           }
         },
         "ru" : {
@@ -5136,6 +5928,12 @@
             "value" : "システムとアプリの保護の上書き"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Obejście ochrony systemowej i aplikacji"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5174,6 +5972,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "ライブアクティビティを非表示にできません"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Nie można ukryć aktywności na żywo"
           }
         },
         "ru" : {
@@ -5216,6 +6020,12 @@
             "value" : "メニューバーアイコンを非表示にできません"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Nie można ukryć ikony na pasku menu"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5254,6 +6064,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "メニューバーアイコンはまだ表示されています。Disbarはアイコンを非表示にできなかったため、数分おきに再試行します。"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ikona na pasku menu jest nadal widoczna. Disbar nie mógł jej usunąć i będzie próbować ponownie co kilka minut."
           }
         },
         "ru" : {
@@ -5296,6 +6112,12 @@
             "value" : "メニューバーアイコンは、ライブアクティビティを非表示にしたときにmacOSが代わりに表示するものです。"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ikona na pasku menu jest wyświetlana przez system macOS, gdy aktywność na żywo jest ukryta."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5334,6 +6156,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "新しいアプリを自動的に信頼する"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ufaj nowym aplikacjom automatycznie"
           }
         },
         "ru" : {
@@ -5376,6 +6204,12 @@
             "value" : "信頼するアプリを選択"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Zaufaj używanym aplikacjom"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5414,6 +6248,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "信頼済みのアプリ"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Zaufane aplikacje"
           }
         },
         "ru" : {
@@ -5456,6 +6296,12 @@
             "value" : "信頼していないアプリでのみ、ライブアクティビティを表示します。"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Zaufane aplikacje nie wyświetlają wskaźnika. Inne aplikacje wyświetlają aktywność na żywo."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5494,6 +6340,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "信頼していないアプリでのみ、メニューバーアイコンを表示します。"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Zaufane aplikacje nie wyświetlają wskaźnika. Inne aplikacje wyświetlają ikonę na pasku menu."
           }
         },
         "ru" : {
@@ -5536,6 +6388,12 @@
             "value" : "下のリストで信頼済みにしたアプリは対象外です。"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Wymienione poniżej zaufane aplikacje nigdy jej nie wyświetlają."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5574,6 +6432,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "再試行"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Spróbuj ponownie"
           }
         },
         "ru" : {
@@ -5616,6 +6480,12 @@
             "value" : "スイッチをオンにすると、そのアプリは信頼済みになります。信頼済みのアプリではインジケータは表示されません。"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Włącz aplikację, aby jej zaufać. Zaufane aplikacje nigdy nie wyświetlają wskaźnika."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5654,6 +6524,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "アンインストール"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Odinstaluj"
           }
         },
         "ru" : {
@@ -5696,6 +6572,12 @@
             "value" : "Disbarをアンインストールしますか？"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Odinstalować Disbar?"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5734,6 +6616,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Disbarをアンインストール…"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Odinstaluj Disbar…"
           }
         },
         "ru" : {
@@ -5777,6 +6665,12 @@
             "value" : "メニューバーの表示設定に認識できない値があります。"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Nieznana wartość widoczności menu."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5815,6 +6709,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "信頼していないアプリのみ"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Niezaufane aplikacje"
           }
         },
         "ru" : {
@@ -5857,6 +6757,12 @@
             "value" : "保護の上書きを使用中"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Teraz używa obejścia ochrony"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5895,6 +6801,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "保護の上書きを使用中 · ライブアクティビティを表示中"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Teraz używa obejścia ochrony · widoczna aktywność na żywo"
           }
         },
         "ru" : {
@@ -5937,6 +6849,12 @@
             "value" : "保護の上書きを使用中 · メニューバーアイコンを表示中"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Teraz używa obejścia ochrony · widoczna ikona na pasku menu"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5975,6 +6893,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "アクセス許可を待っています…"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Czekam na dostęp…"
           }
         },
         "ru" : {
@@ -6017,6 +6941,12 @@
             "value" : "Disbarへようこそ"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Witaj w Disbar"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6055,6 +6985,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "表示方法はDisbarのウインドウでいつでも変更できます。"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Możesz to zmienić w dowolnej chwili w oknie aplikacji Disbar."
           }
         },
         "ru" : {
